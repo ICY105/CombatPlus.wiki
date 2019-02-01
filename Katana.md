@@ -1,0 +1,3 @@
+The katana is a fast melee weapon that uses the concept of "damage decay." Instead of triggering a weapon cooldown when you swing, the katana will it's attack damage when you hit something, and regain this attack damage over time. This system allows you to spam click for a few hits, but will require retreating to allow your damage to recharge.
+
+Recipe (diamond can be replaced with other materials: iron, gold, stone, or wood):
