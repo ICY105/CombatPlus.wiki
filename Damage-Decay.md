@@ -1,0 +1,1 @@
+"Damage Decay" is a combat system where the attack damage of the weapon decreases after attacking something. This lost damage is recovered over time. This is different from the cooldown system as spam clicking is possible. However, you will have to perform successful hit & run attacks in order to manage the decay.
