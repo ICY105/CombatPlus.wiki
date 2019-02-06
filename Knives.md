@@ -7,7 +7,5 @@ Special: Right click to throw knife, consuming 4 durability.
          Deals same damage as attack damage.
          Works in offhand when dual wielding.
 Other Notes: cannot currently be enchanted.
-
-Recipe:
 ```
 ![recipe](https://i.imgur.com/gRsFhLV.png?1)
