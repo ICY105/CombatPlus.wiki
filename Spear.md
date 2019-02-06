@@ -1,4 +1,4 @@
-Combat System: [Modified 1.8](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
+Combat System: [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
 
 ```
 Attack Damage: Half of swords
