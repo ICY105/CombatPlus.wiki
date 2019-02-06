@@ -1,5 +1,6 @@
-```
 Combat System: Standard 1.9
+
+```
 Attack Damage: Half of swords
 Attack Speed: 25% faster than swords
 Durability: 25% normal
