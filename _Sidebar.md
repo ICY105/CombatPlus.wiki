@@ -1,16 +1,18 @@
 # Home
-[Home Page](https://github.com/ImCoolYeah105/CombatPlus/wiki)
+* [Home Page](https://github.com/ImCoolYeah105/CombatPlus/wiki)
 
-[Armory Table](https://github.com/ImCoolYeah105/CombatPlus/wiki/Armory-Table)
+* [Armory Table](https://github.com/ImCoolYeah105/CombatPlus/wiki/Armory-Table)
 
 # Concepts
-[Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
+* [Modified 1.8](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
+
+* [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 
 # Weapons
-[Katana](https://github.com/ImCoolYeah105/CombatPlus/wiki/Katana)
+* [Katana](https://github.com/ImCoolYeah105/CombatPlus/wiki/Katana)
 
-[Sickle](https://github.com/ImCoolYeah105/CombatPlus/wiki/Sickle)
+* [Sickle](https://github.com/ImCoolYeah105/CombatPlus/wiki/Sickle)
 
-[Spear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Spear)
+* [Spear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Spear)
 
-[Knife](https://github.com/ImCoolYeah105/CombatPlus/wiki/Knives)
+* [Knife](https://github.com/ImCoolYeah105/CombatPlus/wiki/Knives)
