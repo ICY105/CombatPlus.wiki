@@ -5,7 +5,7 @@
 
 # Concepts
 * [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
-* [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
+* [Modified 1.9 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
 * [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 
 # Weapons
