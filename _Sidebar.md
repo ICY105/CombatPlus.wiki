@@ -11,5 +11,6 @@
 # Weapons
 * [Katana](https://github.com/ImCoolYeah105/CombatPlus/wiki/Katana)
 * [Sickle](https://github.com/ImCoolYeah105/CombatPlus/wiki/Sickle)
+* [Scythe](https://github.com/ImCoolYeah105/CombatPlus/wiki/Scythes)
 * [Spear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Spear)
 * [Knife](https://github.com/ImCoolYeah105/CombatPlus/wiki/Knives)
