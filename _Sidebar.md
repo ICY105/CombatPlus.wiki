@@ -14,3 +14,4 @@
 * [Scythe](https://github.com/ImCoolYeah105/CombatPlus/wiki/Scythes)
 * [Spear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Spear)
 * [Knife](https://github.com/ImCoolYeah105/CombatPlus/wiki/Knives)
+* [Arc Star](https://github.com/ImCoolYeah105/CombatPlus/wiki/Arc-Star)
