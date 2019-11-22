@@ -1,0 +1,1 @@
+Combo Damage weapons lose attack damage over time. Hitting a target increases their attack damage. They are able to hit targets very fast. Combo Damage weapons are good for overwhelming your opponents or for handling large groups. However, their DPS is lower than normal weapons if you can't sustain a high combo.
