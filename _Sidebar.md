@@ -10,9 +10,11 @@
 * [Combo Damage](https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
 
 # Weapons
-* [Katana](https://github.com/ImCoolYeah105/CombatPlus/wiki/Katana)
 * [Sickle](https://github.com/ImCoolYeah105/CombatPlus/wiki/Sickle)
+* [Hammer](https://github.com/ImCoolYeah105/CombatPlus/wiki/Hammer)
 * [Scythe](https://github.com/ImCoolYeah105/CombatPlus/wiki/Scythes)
+* [Mace](https://github.com/ImCoolYeah105/CombatPlus/wiki/Mace)
+* [Katana](https://github.com/ImCoolYeah105/CombatPlus/wiki/Katana)
 * [Spear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Spear)
 * [Knife](https://github.com/ImCoolYeah105/CombatPlus/wiki/Knives)
 * [Arc Star](https://github.com/ImCoolYeah105/CombatPlus/wiki/Arc-Star)
