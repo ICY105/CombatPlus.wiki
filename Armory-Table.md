@@ -1,5 +1,3 @@
-The armory table is a custom crafting table used to create all custom items in the datapack. It is created at a normal vanilla crafting table.
+The armory table is a custom crafting table used to create all custom items in the datapack. It is created by throwing an Iron Sword on top of a Smithing Table.
 
-Recipe:
-
-![recipe](https://i.imgur.com/o8Su0N8.png?1)
+![Imgur](https://i.imgur.com/BqaKYAE.png)
