@@ -2,7 +2,7 @@ Combat System: [Modified 1.9 Combat](https://github.com/ImCoolYeah105/CombatPlus
 
 ```
 Attack Damage: Same as swords
-Attack Speed: Same as swords
+Attack Speed: Slightly bellow swords
 Durability: normal
 ```
 
