@@ -1,8 +1,8 @@
 Combat System: [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 ```
 Attack Damage: Same as swords
-Attack Decay: 1-1.8
-Recharge Rate: 1.5 Seconds per Attack Decay Amount
+Attack Decay: 3-4.5
+Recharge Rate: 2 Seconds per Attack Decay Amount
 Durability: normal
 ```
 
