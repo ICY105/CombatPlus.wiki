@@ -1,8 +1,8 @@
-Combat System: [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
+Combat System: [Combo Damage]https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
 
 ```
 Attack Damage: Same as swords
-Decay Amount: 1-2 (higher quality has less decay)
+Combo Increase: 0.6-1.2
 Durability: normal
 ```
 
