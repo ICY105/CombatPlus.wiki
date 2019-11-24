@@ -9,3 +9,4 @@ Other Notes: cannot currently be enchanted.
              spear does not have a recipe and must be
              spawned in via commands.
 ```
+Spears do not have a recipe and must be spawned in via command: `/function give:complus/<item>`. They are somewhat OP compared to other weapons.
