@@ -1,3 +1,3 @@
 The "Damage Decay" is a combat style where instead of a complete cooldown being triggered on swing, some cooldown is removed on hit and it recovers slowly over time.
 
-On hit, your cooldown is reduced by 20%, so the next hit will deal -20% Damage. After a brief delay, the cooldown will fill up about half the speed of the weapons normal cooldown. This makes spam clicking possible, but it has negative side effects if you don't moderate it.
+On hit, your cooldown is reduced by 20%, so the next hit will deal -20% Damage. After a brief delay, the cooldown will fill up about half the speed of the weapon's normal cooldown. This makes spam clicking possible, but it has negative side effects if you don't moderate it.
