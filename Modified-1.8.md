@@ -1,1 +1,0 @@
-Weapons using the Modified 1.8 combat system will have no attack cooldown. However, do note that other changes were made to combat that affect the experience, primarily to the way knockback and v-ticks are handled. This is not "1.8 pvp in +1.9"
