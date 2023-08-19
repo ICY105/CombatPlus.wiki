@@ -1,9 +1,9 @@
 # Home
 [Home Page](https://github.com/ImCoolYeah105/CombatPlus/wiki)
 
-# Concepts
-* [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
-* [Modified 1.9 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
+# Combat Styles
+* [No Cooldown](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
+* [Linear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
 * [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 * [Combo Damage](https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
 
