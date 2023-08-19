@@ -1,4 +1,4 @@
-Combat Style: [Combo Damage]https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
+Combat Style: [Combo Damage](https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
 
 ```
 Attack Damage: Same as swords
