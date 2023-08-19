@@ -1,7 +1,6 @@
-Combat System: [Modified 1.9 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
+Combat Style: [Linear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Linear)
 ```
 Attack Damage: Same as Axes
-Attack Speed: Slightly bellow Axes
-Durability: normal
+Attack Speed: -10%
 ```
 ![Imgur](https://i.imgur.com/CkBzXAg.png)
