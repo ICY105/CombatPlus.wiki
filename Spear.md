@@ -1,4 +1,4 @@
-Combat System: [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
+Combat Style: [No Cooldown](https://github.com/ImCoolYeah105/CombatPlus/wiki/No-Cooldown)
 
 ```
 Attack Damage: -50%
