@@ -1,9 +1,8 @@
-Combat System: [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
+Combat Style: [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 ```
 Attack Damage: Same as swords
-Attack Decay: 3-4.5
-Recharge Rate: 2 Seconds per Attack Decay Amount
-Durability: normal
+Attack Decay: 20% per hit
+Recharge Rate: -50%
 ```
 
 Diamond Mace (iron and gold maces made in the same way):
