@@ -2,7 +2,7 @@
 [Home Page](https://github.com/ImCoolYeah105/CombatPlus/wiki)
 
 # Combat Styles
-* [No Cooldown](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
+* [No Cooldown](https://github.com/ICY105/CombatPlus/wiki/No-Cooldown)
 * [Linear](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
 * [Damage Decay](https://github.com/ImCoolYeah105/CombatPlus/wiki/Damage-Decay)
 * [Combo Damage](https://github.com/ImCoolYeah105/CombatPlus/wiki/Combo-Damage)
