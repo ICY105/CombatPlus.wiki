@@ -1,9 +1,8 @@
-Combat System: Standard 1.9
+Combat Style: Standard 1.9
 
 ```
-Attack Damage: Half of swords
-Attack Speed: 25% faster than swords
-Durability: 25% normal
+Attack Damage: -50%
+Attack Speed: +25%
 Special: Right click to throw knife, consuming 4 durability.
          Deals same damage as attack damage.
          Works in offhand when dual wielding.
