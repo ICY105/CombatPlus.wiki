@@ -1,8 +1,6 @@
 # Home
 [Home Page](https://github.com/ImCoolYeah105/CombatPlus/wiki)
 
-[Armory Table](https://github.com/ImCoolYeah105/CombatPlus/wiki/Armory-Table)
-
 # Concepts
 * [Modified 1.8 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.8)
 * [Modified 1.9 Combat](https://github.com/ImCoolYeah105/CombatPlus/wiki/Modified-1.9)
